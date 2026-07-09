@@ -1,0 +1,18 @@
+¿Qué 2 tareas del backlog harías primero?
+Registrar incidencias y recibir notificaciones de nuevos reportes.
+
+¿Por qué son las más importantes?
+Las considero prioritarias porque permiten que los casos se registren desde el inicio 
+y que el equipo encargado sea informado de inmediato para darles seguimiento. 
+Sin estas funciones, sería mucho más difícil organizar la atención de las incidencias 
+y responder a tiempo.
+
+¿Qué significa para ti que una tarea esté “terminada”?
+Para mí, una tarea está terminada cuando cumple con todos los requisitos acordados
+y está lista para usarse sin problema.
+
+Definición simple de terminado:
+
+Cumple lo solicitado.
+Fue revisada.
+Está lista para usarse.

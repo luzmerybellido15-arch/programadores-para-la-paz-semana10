@@ -1,0 +1,9 @@
+Evento: cambio de estado de una incidencia a “pendiente de revisión”.
+
+Acción: enviar una notificación a Telegram al coordinador responsable.
+
+Mensaje: “Una incidencia requiere revisión. Ingrese a la plataforma para verificarla y continuar el proceso.”
+
+Información que no debe enviarse: fotografías personales, números de identificación, direcciones exactas, 
+teléfonos,contraseñas ni otros datos sensibles.
+

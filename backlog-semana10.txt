@@ -1,0 +1,13 @@
+- Como ciudadano quiero registrar una incidencia con evidencia fotográfica 
+para dejar constancia del problema y solicitar su atención.
+
+- Como coordinador quiero recibir una notificación cuando se cree un nuevo reporte 
+para revisarlo y asignarle seguimiento oportunamente.
+
+- Como miembro del equipo quiero consultar y filtrar los reportes por estado y fecha 
+para monitorear su avance y elaborar informes.
+
+Orden de prioridad:
+1. Registrar incidencias.
+2. Recibir notificaciones de nuevos reportes.
+3. Consultar y filtrar reportes.
